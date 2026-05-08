@@ -1,0 +1,20 @@
+# Credentials & secrets — never commit these
+telegram.env
+*.env
+
+# Alert snapshots saved at runtime
+alert.jpg
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# YOLO weights (large binaries)
+*.pt
