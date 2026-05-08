@@ -16,28 +16,36 @@ A simple local surveillance assistant that reads an RTSP camera feed, detects pe
 - Python 3.10+
 - `opencv-python`
 - `ultralytics`
-- `ollama`
 - `requests`
 - `pillow`
+- Ollama CLI installed and configured locally
+- A downloaded Ollama model such as `moondream`
 
 ## Setup
 
 1. Clone or copy the repo into a single directory.
-2. Create a virtual environment:
+2. Install Ollama on your desktop and configure it according to the Ollama docs.
+3. Pull the model used by the app:
+
+```powershell
+ollama pull moondream
+```
+
+4. Create a Python virtual environment:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-3. Install dependencies:
+5. Install Python dependencies:
 
 ```powershell
 python -m pip install -U pip
 python -m pip install .
 ```
 
-4. Create `telegram.env` in the project root with:
+6. Create `telegram.env` in the project root with:
 
 ```text
 TELEGRAM_BOT_TOKEN=your_bot_token
@@ -45,7 +53,7 @@ TELEGRAM_CHAT_ID=your_chat_id
 RTSP_URL=rtsp://your_camera_stream
 ```
 
-5. Ensure the YOLO model file exists:
+7. Ensure the YOLO model file exists:
 
 - `yolov8n.pt`
 
